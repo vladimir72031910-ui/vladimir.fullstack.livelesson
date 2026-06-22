@@ -1,0 +1,43 @@
+@font-face {
+    font-family: "DMSans";
+    src: url('./DMSans-VariableFont_opsz\,wght.ttf');
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "DMSans";
+    margin: 15px 20px;
+}
+
+.left {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.middle {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.middle li a{
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    font-weight: 700;
+    
+}
+.right button {
+    background-color: #485c11;
+    color: white;
+    width: 127px;
+    height: 48px;
+    border-radius: 25px;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    
+
+}
